@@ -1,4 +1,4 @@
-# This file will contain relevant codes for using the gauge clusters functions.
+# Relevant codes for using the gauge clusters functions.
 
 
 --------
